@@ -1,5 +1,5 @@
 
-![Cats Facts Banner](banner.png)
+![Cats Facts Banner](Neon Cats Facts Banner.png)
 
 # Cats Facts 🐱
 
