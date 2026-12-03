@@ -25,13 +25,20 @@ fun facts and an interactive CatAI system.
 
 Ask CatAI questions and receive fun cat-related answers!
 
+
 ## Installation
 
-1. Open a compatible Scratch editor, such as TurboWarp.
+1. Open [TurboWarp](https://turbowarp.org/editor).
 2. Open the Extensions menu.
 3. Select Custom Extension.
-4. Enter the raw URL of CatsFacts.js.
-5. Load the extension and start creating!
+4. Paste the following URL:
+
+```
+https://raw.githubusercontent.com/mmangaming999/CatsFacts/main/CatsFacts-v2.1.js
+```
+
+5. Enable "Run extension without sandbox".
+6. Load the extension and enjoy Cats Facts!
 
 ## Project files
 
